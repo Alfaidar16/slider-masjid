@@ -11,10 +11,10 @@
       "Imsak": 0,
       "Fajr": 4,
       "Sunrise": 0,
-      "Dhuhr": 4,
-      "Asr": 3,
-      "Maghrib": 3,
-      "Isha": 3
+      "Dhuhr": 2,
+      "Asr": 1,
+      "Maghrib": 1,
+      "Isha": 0
     }
   },
   "iqamahOffsets": {
