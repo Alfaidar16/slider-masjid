@@ -9,12 +9,12 @@
     "method": 20,
     "timeCorrections": {
       "Imsak": 0,
-      "Fajr": 4,
+      "Fajr": 2,
       "Sunrise": 0,
-      "Dhuhr": 3,
-      "Asr": 3,
-      "Maghrib": 2,
-      "Isha": 2
+      "Dhuhr": 2,
+      "Asr": 1,
+      "Maghrib": 0,
+      "Isha": 1
     }
   },
   "iqamahOffsets": {
@@ -58,11 +58,11 @@
       "title": "Laporan Keuangan",
       "body": "",
       "duration": 25000,
-      "period": "04 DESEMBER 2026",
-      "saldoAwal": "23,605,500",
-      "pemasukan": "2,110,000",
-      "pengeluaran": "2,180,000",
-      "saldoAkhir": "23,535,500"
+      "period": "11 DESEMBER 2026",
+      "saldoAwal": "23,535,500",
+      "pemasukan": "2,989,000",
+      "pengeluaran": "3,568,500",
+      "saldoAkhir": "22,956,000"
     },
     {
       "id": "a5-contoh-hadist",
