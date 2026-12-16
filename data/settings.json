@@ -9,12 +9,12 @@
     "method": 20,
     "timeCorrections": {
       "Imsak": 0,
-      "Fajr": 2,
+      "Fajr": 5,
       "Sunrise": 0,
-      "Dhuhr": 2,
-      "Asr": 1,
-      "Maghrib": 0,
-      "Isha": 1
+      "Dhuhr": 5,
+      "Asr": 5,
+      "Maghrib": 5,
+      "Isha": 5
     }
   },
   "iqamahOffsets": {
